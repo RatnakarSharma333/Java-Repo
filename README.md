@@ -1,0 +1,2 @@
+# Java-Repo
+Practice Purpose
